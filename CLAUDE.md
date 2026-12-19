@@ -67,7 +67,7 @@ and where we left off. Keep it up to date at the end of each working session.
   - Current clusters: kitchen (1), outdoors "Hiking patterns" (2), city "City and traffic patterns" (3), travel (4),
     conferences (5), office (6), shared-spaces (7), fitness (8), embroidery (9), home "Home and household patterns" (10),
     dining "Table and dining patterns" (11), notebooks "Jupyter notebook patterns for HASS" (12),
-    trade "Trade agreement patterns" (13).
+    trade "Trade agreement patterns" (13), language-data "Language data patterns" (14, LDaCA).
 - **Cross-links:** inside a body, link with a relative path, `[Title](../other-id/)`, and/or list ids in `related`.
   - `getRelatedMap()` in `src/lib/patterns.ts` makes the links two-way and shows them as "Related patterns".
   - Unknown ids **fail the build** on purpose.
@@ -193,6 +193,28 @@ sections above.
   (confirmed on DFAT's site).
 - aph.gov.au returns 403 to curl, so JSCOT is referenced through DFAT pages.
 - The user hasn't reviewed these yet.
+
+## Session 2026-12-20: language data (LDaCA)
+
+- New area `language-data` with 20 patterns and two journeys:
+  - "From ELAN recordings to an archived language collection": inventory, ELAN hygiene, audio masters, consent,
+    licensing (the user asked for licensing as its own step), Crate-O/RO-Crate, the workflow in code, archive, DOI and
+    LDaCA portal onboarding.
+  - "Joining LDaCA as a postdoc": serves both the postdoc and the researcher hiring them. It starts with
+    `ldaca-role-skills-profile`, then the foundations (FAIR/CARE, shell/git, JSON-LD, RO-Crate, the LDaCA profile),
+    then the stack, access control, the API, and learning on a real collection.
+  - Both journeys reuse notebook patterns (raw-data-read-only, notebooks-in-git, pin-the-environment).
+- A verified research fact sheet came first (session scratchpad only). Facts it corrected, as of December 2026:
+  - Access control is **CADRE** (Five Safes) with CILogon sign-in, not REMS.
+  - The LDaCA/ATAP BinderHub is decommissioned (use mybinder.org or the Nectar BinderHub).
+  - RO-Crate 1.3 is current.
+  - Portal deposit is **by arrangement** (five-step onboarding with the data steward).
+  - LDaCA doesn't mint DOIs; PARADISEC does (10.26278).
+  - Oni and arocapi moved to the `crate-works` GitHub org.
+- rse-cep.org (the site this one is modelled on) lives in LDaCA's GitHub org.
+- Possible AIdea for the user to decide: "name a literary executor in your will" in `choose-a-language-archive`
+  (PARADISEC's own advice).
+- The user hasn't reviewed these yet. The weekly RO-Crate clinic time and the LDaCA service URLs will date.
 
 ## Where we left off / possible next steps
 

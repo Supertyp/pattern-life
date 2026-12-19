@@ -156,4 +156,42 @@ export const journeys: Journey[] = [
       'implementing-trade-agreements',
     ],
   },
+  {
+    title: 'From ELAN recordings to an archived language collection',
+    intro:
+      'For a researcher with a folder of WAV recordings and ELAN transcriptions: clean and organise the files, settle consent, access and licences, describe the collection in RO-Crate with Crate-O, archive it with a DOI, and make it available in the LDaCA portal.',
+    steps: [
+      'language-collection-inventory',
+      'raw-data-read-only',
+      'elan-file-hygiene',
+      'archival-audio-files',
+      'consent-and-access-conditions',
+      'licensing-language-data',
+      'describe-collection-in-ro-crate',
+      'reproducible-curation-workflow',
+      'notebooks-in-git',
+      'choose-a-language-archive',
+      'doi-for-language-collections',
+      'ldaca-portal-onboarding',
+    ],
+  },
+  {
+    title: 'Joining LDaCA as a postdoc',
+    intro:
+      'For a postdoc with a basic grounding in code who joins a language data team, and for the researcher hiring them: the skills the role needs, the foundations to learn first, and the LDaCA technologies to learn on a real collection.',
+    steps: [
+      'ldaca-role-skills-profile',
+      'fair-and-care-principles',
+      'shell-and-git-foundations',
+      'pin-the-environment',
+      'json-ld-foundations',
+      'ro-crate-foundations',
+      'ldac-profile-and-vocabulary',
+      'describe-collection-in-ro-crate',
+      'ldaca-platform-stack',
+      'ldaca-access-control',
+      'ldaca-api-in-notebooks',
+      'learn-on-a-real-collection',
+    ],
+  },
 ];
