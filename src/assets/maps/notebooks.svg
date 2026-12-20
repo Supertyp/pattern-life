@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 1379" role="img" class="journey-map" aria-labelledby="nbMapTitle nbMapDesc" font-family="'Inter Tight Variable', 'Inter Tight', Inter, system-ui, sans-serif">
+<title id="nbMapTitle">Journey map of the Jupyter notebook patterns</title>
+<desc id="nbMapDesc">A subway-style map. Line 1, in vermilion: exploring your own dataset with notebooks. Line 2, in blue: harvesting data from apis with notebooks. Where both journeys use the same patterns, the lines run side by side through shared interchange stops. Each stop links to its pattern.</desc>
+<style>.journey-map a .hit{fill:transparent}.journey-map a:hover text,.journey-map a:focus text{text-decoration:underline}.journey-map a:focus{outline:none}.journey-map a:focus-visible .hit{fill:rgba(33,96,168,.12)}</style>
+<rect width="760" height="1379" fill="#ffffff"/>
+<g font-size="15" fill="#1d1b17">
+<rect x="40" y="27" width="46" height="14" rx="7" fill="#D4572A"/>
+<circle cx="63" cy="34" r="11" fill="#D4572A"/>
+<text x="63" y="38.5" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">1</text>
+<text x="100" y="39" font-weight="600">Exploring your own dataset with notebooks</text>
+<rect x="40" y="61" width="46" height="14" rx="7" fill="#2160A8"/>
+<circle cx="63" cy="68" r="11" fill="#2160A8"/>
+<text x="63" y="72.5" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">2</text>
+<text x="100" y="73" font-weight="600">Harvesting data from APIs with notebooks</text>
+<rect x="43" y="91" width="40" height="22" rx="11" fill="#ffffff" stroke="#1d1b17" stroke-width="4"/>
+<text x="100" y="107">Interchange: on both journeys, where the lines run side by side</text>
+</g>
+<path d="M 295.0 160.0 L 295.0 349.9 L 373.0 427.9 L 373.0 491.7 L 295.0 569.7 L 295.0 807.5 L 373.0 885.5 L 373.0 1339.0" fill="none" stroke="#D4572A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 465.0 160.0 L 465.0 349.9 L 387.0 427.9 L 387.0 491.7 L 465.0 569.7 L 465.0 807.5 L 387.0 885.5 L 387.0 1007.3 L 465.0 1085.3 L 465.0 1149.1 L 387.0 1227.1 L 387.0 1339.0" fill="none" stroke="#2160A8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="295" cy="160" r="17" fill="#D4572A"/>
+<text x="295" y="166" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<circle cx="465" cy="160" r="17" fill="#2160A8"/>
+<text x="465" y="166" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">2</text>
+<a href="/pattern-life/patterns/notebook-project-layout/" aria-label="Laying out the project">
+<rect class="hit" x="72" y="186" width="223" height="32" rx="6"/>
+<circle cx="295" cy="202" r="9" fill="#ffffff" stroke="#D4572A" stroke-width="5"/>
+<text x="273.0" y="207.0" text-anchor="end" font-size="15" font-weight="700" fill="#1d1b17"><tspan x="273.0">Laying out the project</tspan></text>
+</a>
+<a href="/pattern-life/patterns/raw-data-read-only/" aria-label="Keeping raw data read-only">
+<rect class="hit" x="139" y="235" width="156" height="50" rx="6"/>
+<circle cx="295" cy="260" r="9" fill="#ffffff" stroke="#D4572A" stroke-width="5"/>
+<text x="273.0" y="256.0" text-anchor="end" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="273.0">Keeping raw</tspan><tspan x="273.0" dy="18">data read-only</tspan></text>
+</a>
+<a href="/pattern-life/patterns/api-keys-out-of-notebooks/" aria-label="API keys out of notebooks">
+<rect class="hit" x="443" y="177" width="139" height="50" rx="6"/>
+<circle cx="465" cy="202" r="9" fill="#ffffff" stroke="#2160A8" stroke-width="5"/>
+<text x="487.0" y="198.0" text-anchor="start" font-size="15" font-weight="700" fill="#1d1b17"><tspan x="487.0">API keys out</tspan><tspan x="487.0" dy="18">of notebooks</tspan></text>
+</a>
+<a href="/pattern-life/patterns/polite-api-harvesting/" aria-label="Harvesting politely">
+<rect class="hit" x="443" y="244" width="198" height="32" rx="6"/>
+<circle cx="465" cy="260" r="9" fill="#ffffff" stroke="#2160A8" stroke-width="5"/>
+<text x="487.0" y="265.0" text-anchor="start" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="487.0">Harvesting politely</tspan></text>
+</a>
+<a href="/pattern-life/patterns/resumable-api-harvests/" aria-label="Resumable harvests">
+<rect class="hit" x="443" y="302" width="189" height="32" rx="6"/>
+<circle cx="465" cy="318" r="9" fill="#ffffff" stroke="#2160A8" stroke-width="5"/>
+<text x="487.0" y="323.0" text-anchor="start" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="487.0">Resumable harvests</tspan></text>
+</a>
+<a href="/pattern-life/patterns/data-provenance-notes/" aria-label="Data provenance notes">
+<rect class="hit" x="358" y="444" width="226" height="32" rx="6"/>
+<rect x="359" y="447.79999999999995" width="42" height="24" rx="12" fill="#ffffff" stroke="#1d1b17" stroke-width="4.5"/>
+<text x="414.0" y="464.8" text-anchor="start" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="414.0">Data provenance notes</tspan></text>
+</a>
+<a href="/pattern-life/patterns/sensitive-data-in-notebooks/" aria-label="Sensitive data in notebooks">
+<rect class="hit" x="139" y="577" width="156" height="50" rx="6"/>
+<circle cx="295" cy="601.5999999999999" r="9" fill="#ffffff" stroke="#D4572A" stroke-width="5"/>
+<text x="273.0" y="597.6" text-anchor="end" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="273.0">Sensitive data</tspan><tspan x="273.0" dy="18">in notebooks</tspan></text>
+</a>
+<a href="/pattern-life/patterns/notebook-as-narrative/" aria-label="The notebook as a narrative">
+<rect class="hit" x="139" y="635" width="156" height="50" rx="6"/>
+<circle cx="295" cy="659.5999999999999" r="9" fill="#ffffff" stroke="#D4572A" stroke-width="5"/>
+<text x="273.0" y="655.6" text-anchor="end" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="273.0">The notebook</tspan><tspan x="273.0" dy="18">as a narrative</tspan></text>
+</a>
+<a href="/pattern-life/patterns/sample-before-full-run/" aria-label="Sample before the full run">
+<rect class="hit" x="148" y="693" width="147" height="50" rx="6"/>
+<circle cx="295" cy="717.5999999999999" r="9" fill="#ffffff" stroke="#D4572A" stroke-width="5"/>
+<text x="273.0" y="713.6" text-anchor="end" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="273.0">Sample before</tspan><tspan x="273.0" dy="18">the full run</tspan></text>
+</a>
+<a href="/pattern-life/patterns/restart-and-run-all/" aria-label="Restart and run all">
+<rect class="hit" x="97" y="760" width="198" height="32" rx="6"/>
+<circle cx="295" cy="775.5999999999999" r="9" fill="#ffffff" stroke="#D4572A" stroke-width="5"/>
+<text x="273.0" y="780.6" text-anchor="end" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="273.0">Restart and run all</tspan></text>
+</a>
+<a href="/pattern-life/patterns/functions-out-of-notebooks/" aria-label="Functions out of notebooks">
+<rect class="hit" x="443" y="635" width="147" height="50" rx="6"/>
+<circle cx="465" cy="659.5999999999999" r="9" fill="#ffffff" stroke="#2160A8" stroke-width="5"/>
+<text x="487.0" y="655.6" text-anchor="start" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="487.0">Functions out</tspan><tspan x="487.0" dy="18">of notebooks</tspan></text>
+</a>
+<a href="/pattern-life/patterns/parameterised-notebooks/" aria-label="Parameterised notebooks">
+<rect class="hit" x="443" y="702" width="231" height="32" rx="6"/>
+<circle cx="465" cy="717.5999999999999" r="9" fill="#ffffff" stroke="#2160A8" stroke-width="5"/>
+<text x="487.0" y="722.6" text-anchor="start" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="487.0">Parameterised notebooks</tspan></text>
+</a>
+<a href="/pattern-life/patterns/pin-the-environment/" aria-label="Pinning the environment">
+<rect class="hit" x="358" y="901" width="243" height="32" rx="6"/>
+<rect x="359" y="905.3999999999999" width="42" height="24" rx="12" fill="#ffffff" stroke="#1d1b17" stroke-width="4.5"/>
+<text x="414.0" y="922.4" text-anchor="start" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="414.0">Pinning the environment</tspan></text>
+</a>
+<a href="/pattern-life/patterns/notebooks-in-git/" aria-label="Notebooks in git">
+<rect class="hit" x="358" y="959" width="184" height="32" rx="6"/>
+<rect x="359" y="963.3999999999999" width="42" height="24" rx="12" fill="#ffffff" stroke="#1d1b17" stroke-width="4.5"/>
+<text x="414.0" y="980.4" text-anchor="start" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="414.0">Notebooks in git</tspan></text>
+</a>
+<a href="/pattern-life/patterns/test-notebooks-in-ci/" aria-label="Testing notebooks automatically">
+<rect class="hit" x="443" y="1092" width="181" height="50" rx="6"/>
+<circle cx="465" cy="1117.1999999999998" r="9" fill="#ffffff" stroke="#2160A8" stroke-width="5"/>
+<text x="487.0" y="1113.2" text-anchor="start" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="487.0">Testing notebooks</tspan><tspan x="487.0" dy="18">automatically</tspan></text>
+</a>
+<a href="/pattern-life/patterns/binder-ready-repository/" aria-label="A Binder-ready repository">
+<rect class="hit" x="358" y="1234" width="168" height="50" rx="6"/>
+<rect x="359" y="1247.0" width="42" height="24" rx="12" fill="#ffffff" stroke="#1d1b17" stroke-width="4.5"/>
+<text x="414.0" y="1255.0" text-anchor="start" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="414.0">A Binder-ready</tspan><tspan x="414.0" dy="18">repository</tspan></text>
+</a>
+<a href="/pattern-life/patterns/archive-on-zenodo/" aria-label="Archiving on Zenodo">
+<rect class="hit" x="358" y="1301" width="210" height="32" rx="6"/>
+<rect x="359" y="1305.0" width="42" height="24" rx="12" fill="#ffffff" stroke="#1d1b17" stroke-width="4.5"/>
+<text x="414.0" y="1322.0" text-anchor="start" font-size="15" font-weight="700" fill="#1d1b17"><tspan x="414.0">Archiving on Zenodo</tspan></text>
+</a>
+</svg>
