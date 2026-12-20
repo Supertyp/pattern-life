@@ -7,7 +7,8 @@
     "dev": "astro dev --host",
     "build": "astro build && pagefind --site dist",
     "preview": "astro preview --host",
-    "diagrams": "plantuml -tsvg \"src/content/patterns/diagrams/*.puml\""
+    "diagrams": "plantuml -tsvg \"src/content/patterns/diagrams/*.puml\"",
+    "maps": "python3 scripts/language-data-map.py src/assets/maps/language-data.svg"
   },
   "dependencies": {
     "@astrojs/markdown-satteri": "^0.4.4",

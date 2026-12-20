@@ -88,6 +88,19 @@ and where we left off. Keep it up to date at the end of each working session.
   links, and a colour legend (green `#DCEBDF` = good, amber `#F6E7C1` = conditional, red `#F4D3CF` = keep clear).
   Diagrams sit on a white card in dark mode too (CSS rule `.prose img[src$='.svg']`).
 
+## Journey maps (subway style)
+
+- An area page shows a subway-style **journey map** if `src/assets/maps/<cluster id>.svg` exists. So far only
+  `language-data` has one, approved by the user on 2026-12-20.
+  - Stops are patterns and lines are journeys. Both lines cross at their shared pattern (the interchange), and patterns
+    borrowed from another area are square "transfer" stops.
+  - The layout is **vertical, so that it never needs a sideways scroll**. The user rejected the horizontal version.
+- Made by `scripts/language-data-map.py` (`npm run maps`). The stop lists are hard-coded in the script, so update them
+  when the journeys change, rerun it and commit the SVG.
+- The SVG is **inlined** (`set:html` in `src/pages/patterns/clusters/[slug].astro`), not used as an `<img>`, so that
+  each stop (marker and label together) is a clickable link. The links include the `/pattern-life` base.
+- Check renders with `rsvg-convert -w 760 file.svg -o file.png` (installed).
+
 ## Site structure
 
 - `/`: home page with "What is a pattern?", "A pattern language" (stats, how to use it, CTA to journeys), life-area

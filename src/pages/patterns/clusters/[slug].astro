@@ -11,6 +11,11 @@ export async function getStaticPaths() {
 }
 
 const { cluster, patterns } = Astro.props;
+
+// Optional subway-style journey map for an area: src/assets/maps/<cluster id>.svg (made by `npm run maps`).
+// Inlined rather than used as <img>, so that the stops stay clickable links.
+const maps = import.meta.glob<string>('../../../assets/maps/*.svg', { query: '?raw', import: 'default', eager: true });
+const journeyMap = maps[`../../../assets/maps/${cluster.id}.svg`];
 const { Content } = await render(cluster);
 ---
 <BaseLayout title={cluster.data.title} description={cluster.data.framing}>
@@ -20,6 +25,13 @@ const { Content } = await render(cluster);
       <p class="lead">{cluster.data.framing}</p>
     </header>
     <div class="prose"><Content /></div>
+    {journeyMap && (
+      <section class="journey-map-section">
+        <h2>Journey map</h2>
+        <p class="page-intro">Each stop is a pattern and each line is a journey. Select a stop to open its pattern.</p>
+        <div class="journey-map-card" set:html={journeyMap} />
+      </section>
+    )}
     <section class="members">
       <h2>Patterns in this area</h2>
       <PatternList patterns={patterns} showAppliesWhen />
@@ -31,5 +43,16 @@ const { Content } = await render(cluster);
 <style>
   .lead { margin-bottom: 1.5rem; }
   .members { margin-top: 2.5rem; }
-  .members h2 { font-size: 1.3rem; }
+  .members h2, .journey-map-section h2 { font-size: 1.3rem; }
+  .journey-map-section { margin-top: 2.5rem; }
+  /* White card in both themes, like the diagrams. */
+  .journey-map-card {
+    background: #fff;
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    padding: 0.5rem;
+    margin-top: 1rem;
+    max-width: 760px;
+  }
+  .journey-map-card :global(svg) { display: block; width: 100%; height: auto; }
 </style>
