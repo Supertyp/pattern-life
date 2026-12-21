@@ -91,11 +91,15 @@ and where we left off. Keep it up to date at the end of each working session.
 ## Journey maps (subway style)
 
 - An area page shows a subway-style **journey map** if `src/assets/maps/<cluster id>.svg` exists. There are two:
-  - `language-data`, approved by the user on 2026-12-20. Green and plum; the lines cross in an X.
+  - `language-data`: three lines, green (1), plum (2) and ochre (3).
+    - **The lines must not cross.** The user disliked the first version, where they crossed in an X; it was redrawn on
+      2026-12-22.
+    - Line 1 runs straight down the middle. Line 3 runs beside it where they share stops and branches left otherwise.
+    - Line 2 has its own branch on the right, and all three meet at the Crate-O stop.
   - `notebooks`, vermilion and blue. The user asked for new colours on each map, and for **two parallel lines** where
     both journeys visit the same patterns in a row. Shared stops are capsule-shaped interchanges.
-  - Stops are patterns and lines are journeys. Both lines cross at their shared pattern (the interchange), and patterns
-    borrowed from another area are square "transfer" stops.
+  - Stops are patterns and lines are journeys. Shared stops are capsules where the lines run side by side. On the
+    language-data map, stops also in the notebook area have square corners.
   - The layout is **vertical, so that it never needs a sideways scroll**. The user rejected the horizontal version.
 - Made by `scripts/language-data-map.py` and `scripts/notebooks-map.py` (`npm run maps` runs both). The notebooks
   script is the more general one: its route is a list of `split` and `trunk` sections. The stop lists are hard-coded in the script, so update them
@@ -231,6 +235,21 @@ sections above.
 - Possible AIdea for the user to decide: "name a literary executor in your will" in `choose-a-language-archive`
   (PARADISEC's own advice).
 - The user hasn't reviewed these yet. The weekly RO-Crate clinic time and the LDaCA service URLs will date.
+
+## Session 2026-12-22: legacy text corpus journey
+
+- Third language-data journey: "Cleaning a legacy text corpus in an Indigenous language" (plain .txt files). It ends
+  at the Crate-O stop and then `archive-with-paradisec`, as the user asked.
+- Five new patterns: `legacy-text-encodings`, `legacy-text-structure`, `orthography-normalisation`,
+  `analysis-ready-text` and `archive-with-paradisec`. `language-collection-inventory` was widened to cover texts.
+- PARADISEC facts, verified against its deposit form (v20261013) and pages:
+  - deposit is by email (admin@paradisec.org.au) and the deposit form; depositors can't upload files themselves;
+  - files are named `COLLECTION-ITEM-file.ext`;
+  - accepted text formats are .txt, .xml, .html, .pdf, .rtf and .csv;
+  - DOIs are DataCite 10.26278 (at collection, item and file level);
+  - the catalogue (Nabu) has an Oni front end.
+- The journey follows the order of the shared stops in journey 1, which puts consent after the cleaning steps. That
+  keeps the map free of crossings; the cleaning patterns still point to consent and the community's authority early.
 
 ## Where we left off / possible next steps
 

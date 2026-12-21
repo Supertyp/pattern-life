@@ -4,9 +4,9 @@ type: preparation
 cluster: language-data
 problem: Recordings and transcriptions pile up over years of fieldwork, and without a list of what exists you can't tell what belongs together, what's missing or what you're allowed to share.
 appliesWhen:
-  - you have folders or drives of recordings and transcriptions from past fieldwork
+  - you have folders or drives of recordings, transcriptions or texts from past fieldwork or projects
   - you plan to archive, share or describe the collection
-  - more than one person recorded or transcribed the material
+  - more than one person recorded, transcribed or typed the material
 authors: [Pattern Life team]
 published: 2026-12-20
 related: [raw-data-read-only, elan-file-hygiene, consent-and-access-conditions, describe-collection-in-ro-crate, data-provenance-notes]
@@ -14,13 +14,13 @@ related: [raw-data-read-only, elan-file-hygiene, consent-and-access-conditions, 
 
 ## Summary
 
-This pattern is for researchers who want to archive or share a collection of language recordings and transcriptions. It describes how to list every file before you change anything, so that the rest of the work starts from a complete and trustworthy picture.
+This pattern is for researchers who want to archive or share a collection of language recordings and transcriptions, or a corpus of texts. It describes how to list every file before you change anything, so that the rest of the work starts from a complete and trustworthy picture.
 
 | Recommendation | Why? |
 | --- | --- |
 | Gather everything into one place and list it before you rename, convert or delete a single file. | The list is your baseline. It shows duplicates, gaps and odd files while you can still trace where they came from. |
-| Keep one spreadsheet row per session (one recording event), with date, place, speakers, languages, recorder, files and consent status. | Archives describe collections at this level (PARADISEC calls it an item, LDaCA an object), so the sheet becomes your metadata later. |
-| Choose one naming scheme in which each `.eaf` shares its base name with the `.wav` it transcribes. | Archives and online players pair transcriptions with media by file name, and a clean scheme makes the pairs obvious to people and scripts. |
+| Keep one spreadsheet row per session (one recording event) or per text, with date, place, speakers or authors, languages, recorder or source, files and consent status. | Archives describe collections at this level (PARADISEC calls it an item, LDaCA an object), so the sheet becomes your metadata later. |
+| Choose one naming scheme in which each `.eaf` shares its base name with the `.wav` it transcribes, and each text file has a stable, unique name. | Archives and online players pair transcriptions with media by file name, and a clean scheme makes the pairs obvious to people and scripts. |
 | Make a checksum for every file at the start and keep the list with the collection. | A checksum is a file's fingerprint, so you can prove later that nothing was damaged or changed while copying. |
 | Write "unknown" or a question in the sheet rather than guessing. | A guessed speaker name or date looks like a fact to everyone who reads the sheet after you. |
 

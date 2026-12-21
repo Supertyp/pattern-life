@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 1051" role="img" class="journey-map" aria-labelledby="mapTitle mapDesc" font-family="'Inter Tight Variable', 'Inter Tight', Inter, system-ui, sans-serif">
-<title id="mapTitle">Journey map of the language data patterns</title>
-<desc id="mapDesc">A subway-style map. Line 1, in green, runs from raw ELAN recordings to an archived collection; line 2, in plum, covers joining LDaCA as a postdoc. The lines cross at the pattern on describing a collection in RO-Crate with Crate-O. Each stop links to its pattern.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 1693" role="img" class="journey-map" aria-labelledby="ldMapTitle ldMapDesc" font-family="'Inter Tight Variable', 'Inter Tight', Inter, system-ui, sans-serif">
+<title id="ldMapTitle">Journey map of the language data patterns</title>
+<desc id="ldMapDesc">A subway-style map with three lines. Line 1, in green: from elan recordings to an archived collection. Line 2, in plum: joining ldaca as a postdoc. Line 3, in ochre: cleaning a legacy text corpus. Where journeys share patterns, the lines run side by side through shared interchange stops; all three meet at describing the collection in RO-Crate with Crate-O. Each stop links to its pattern.</desc>
 <style>.journey-map a .hit{fill:transparent}.journey-map a:hover text,.journey-map a:focus text{text-decoration:underline}.journey-map a:focus{outline:none}.journey-map a:focus-visible .hit{fill:rgba(31,122,90,.12)}</style>
-<rect width="760" height="1051" fill="#ffffff"/>
-<g font-size="15" fill="#1d1b17">
+<rect width="830" height="1693" fill="#ffffff"/>
+<g font-size="16" fill="#1d1b17">
 <rect x="40" y="27" width="46" height="14" rx="7" fill="#1F7A5A"/>
 <circle cx="63" cy="34" r="11" fill="#1F7A5A"/>
 <text x="63" y="38.5" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">1</text>
@@ -12,132 +12,162 @@
 <circle cx="63" cy="68" r="11" fill="#7A3FA0"/>
 <text x="63" y="72.5" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">2</text>
 <text x="100" y="73" font-weight="600">Joining LDaCA as a postdoc</text>
-<rect x="53" y="92" width="20" height="20" rx="4" fill="#ffffff" stroke="#1d1b17" stroke-width="4"/>
-<text x="100" y="107">Transfer: pattern from the Jupyter notebook area</text>
-<circle cx="63" cy="136" r="13" fill="#ffffff" stroke="#1d1b17" stroke-width="4"/>
-<circle cx="63" cy="136" r="4" fill="#1d1b17"/>
-<text x="100" y="141">Interchange: on both journeys</text>
+<rect x="40" y="95" width="46" height="14" rx="7" fill="#C27C0E"/>
+<circle cx="63" cy="102" r="11" fill="#C27C0E"/>
+<text x="63" y="106.5" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">3</text>
+<text x="100" y="107" font-weight="600">Cleaning a legacy text corpus</text>
+<rect x="43" y="125" width="40" height="22" rx="11" fill="#ffffff" stroke="#1d1b17" stroke-width="4"/>
+<text x="100" y="141">Interchange: on more than one journey</text>
+<rect x="53" y="160" width="20" height="20" rx="3" fill="#ffffff" stroke="#1d1b17" stroke-width="4"/>
+<text x="100" y="175">Square corners: also in the Jupyter notebook area</text>
 </g>
-<path d="M 270.0 188.0 L 270.0 563.5 L 380.0 673.5 L 490.0 783.5 L 490.0 1023.0" fill="none" stroke="#1F7A5A" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 490.0 188.0 L 490.0 563.5 L 380.0 673.5 L 270.0 783.5 L 270.0 965.0" fill="none" stroke="#7A3FA0" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="270" cy="188" r="17" fill="#1F7A5A"/>
-<text x="270" y="194" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">1</text>
-<circle cx="490" cy="188" r="17" fill="#7A3FA0"/>
-<text x="490" y="194" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">2</text>
+<path d="M 560.0 234.0 L 560.0 993.7 L 464.0 1089.7 L 464.0 1153.5 L 560.0 1249.5 L 560.0 1477.4" fill="none" stroke="#7A3FA0" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 467.0 234.0 L 450.0 251.0 L 450.0 1653.9" fill="none" stroke="#1F7A5A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 419.0 234.0 L 436.0 251.0 L 436.0 393.9 L 265.0 564.9 L 265.0 802.7 L 436.0 973.7 L 436.0 1153.5 L 265.0 1324.5 L 265.0 1378.4" fill="none" stroke="#C27C0E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="419" cy="234" r="16" fill="#C27C0E"/>
+<text x="419" y="240" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">3</text>
+<circle cx="467" cy="234" r="16" fill="#1F7A5A"/>
+<text x="467" y="240" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">1</text>
+<circle cx="560" cy="234" r="16" fill="#7A3FA0"/>
+<text x="560" y="240" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">2</text>
 <a href="/pattern-life/patterns/language-collection-inventory/" aria-label="Taking stock of the collection">
-<rect class="hit" x="108" y="206" width="162" height="48" rx="6"/>
-<circle cx="270" cy="230" r="9" fill="#ffffff" stroke="#1F7A5A" stroke-width="5"/>
-<text x="248.0" y="226.0" text-anchor="end" font-size="15" font-weight="700" fill="#1d1b17"><tspan x="248.0">Taking stock of</tspan><tspan x="248.0" dy="18">the collection</tspan></text>
+<rect class="hit" x="256" y="278" width="214" height="53" rx="6"/>
+<rect x="422" y="292" width="42" height="24" rx="12" fill="#ffffff" stroke="#1d1b17" stroke-width="4.5"/>
+<text x="408.0" y="300.0" text-anchor="end" font-size="16" font-weight="700" fill="#1d1b17"><tspan x="408.0">Taking stock of</tspan><tspan x="408.0" dy="19">the collection</tspan></text>
 </a>
 <a href="/pattern-life/patterns/raw-data-read-only/" aria-label="Keeping raw data read-only">
-<rect class="hit" x="116" y="264" width="154" height="48" rx="6"/>
-<rect x="260" y="278" width="20" height="20" rx="4" fill="#ffffff" stroke="#1d1b17" stroke-width="4"/>
-<text x="248.0" y="284.0" text-anchor="end" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="248.0">Keeping raw</tspan><tspan x="248.0" dy="18">data read-only</tspan></text>
+<rect class="hit" x="265" y="336" width="205" height="53" rx="6"/>
+<rect x="422" y="350" width="42" height="24" rx="3" fill="#ffffff" stroke="#1d1b17" stroke-width="4.5"/>
+<text x="408.0" y="358.0" text-anchor="end" font-size="16" font-weight="500" fill="#1d1b17"><tspan x="408.0">Keeping raw</tspan><tspan x="408.0" dy="19">data read-only</tspan></text>
+</a>
+<a href="/pattern-life/patterns/legacy-text-encodings/" aria-label="Converting legacy text to Unicode">
+<rect class="hit" x="71" y="570" width="210" height="53" rx="6"/>
+<circle cx="265" cy="596.8" r="9" fill="#ffffff" stroke="#C27C0E" stroke-width="5"/>
+<text x="241.0" y="592.8" text-anchor="end" font-size="16" font-weight="500" fill="#1d1b17"><tspan x="241.0">Converting legacy</tspan><tspan x="241.0" dy="19">text to Unicode</tspan></text>
+</a>
+<a href="/pattern-life/patterns/legacy-text-structure/" aria-label="Untangling the text structure">
+<rect class="hit" x="98" y="628" width="183" height="53" rx="6"/>
+<circle cx="265" cy="654.8" r="9" fill="#ffffff" stroke="#C27C0E" stroke-width="5"/>
+<text x="241.0" y="650.8" text-anchor="end" font-size="16" font-weight="500" fill="#1d1b17"><tspan x="241.0">Untangling the</tspan><tspan x="241.0" dy="19">text structure</tspan></text>
+</a>
+<a href="/pattern-life/patterns/orthography-normalisation/" aria-label="Normalising the orthography">
+<rect class="hit" x="89" y="686" width="192" height="53" rx="6"/>
+<circle cx="265" cy="712.8" r="9" fill="#ffffff" stroke="#C27C0E" stroke-width="5"/>
+<text x="241.0" y="708.8" text-anchor="end" font-size="16" font-weight="500" fill="#1d1b17"><tspan x="241.0">Normalising</tspan><tspan x="241.0" dy="19">the orthography</tspan></text>
+</a>
+<a href="/pattern-life/patterns/analysis-ready-text/" aria-label="Analysis-ready texts">
+<rect class="hit" x="45" y="754" width="236" height="34" rx="6"/>
+<circle cx="265" cy="770.8" r="9" fill="#ffffff" stroke="#C27C0E" stroke-width="5"/>
+<text x="241.0" y="776.3" text-anchor="end" font-size="16" font-weight="500" fill="#1d1b17"><tspan x="241.0">Analysis-ready texts</tspan></text>
 </a>
 <a href="/pattern-life/patterns/elan-file-hygiene/" aria-label="Tidying ELAN files">
-<rect class="hit" x="83" y="331" width="187" height="30" rx="6"/>
-<circle cx="270" cy="346" r="9" fill="#ffffff" stroke="#1F7A5A" stroke-width="5"/>
-<text x="248.0" y="351.0" text-anchor="end" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="248.0">Tidying ELAN files</tspan></text>
+<rect class="hit" x="318" y="599" width="148" height="53" rx="6"/>
+<circle cx="450" cy="625.8" r="9" fill="#ffffff" stroke="#1F7A5A" stroke-width="5"/>
+<text x="426.0" y="621.8" text-anchor="end" font-size="16" font-weight="500" fill="#1d1b17"><tspan x="426.0">Tidying</tspan><tspan x="426.0" dy="19">ELAN files</tspan></text>
 </a>
 <a href="/pattern-life/patterns/archival-audio-files/" aria-label="Archival audio masters">
-<rect class="hit" x="49" y="389" width="221" height="30" rx="6"/>
-<circle cx="270" cy="404" r="9" fill="#ffffff" stroke="#1F7A5A" stroke-width="5"/>
-<text x="248.0" y="409.0" text-anchor="end" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="248.0">Archival audio masters</tspan></text>
+<rect class="hit" x="292" y="715" width="174" height="53" rx="6"/>
+<circle cx="450" cy="741.8" r="9" fill="#ffffff" stroke="#1F7A5A" stroke-width="5"/>
+<text x="426.0" y="737.8" text-anchor="end" font-size="16" font-weight="500" fill="#1d1b17"><tspan x="426.0">Archival</tspan><tspan x="426.0" dy="19">audio masters</tspan></text>
 </a>
 <a href="/pattern-life/patterns/consent-and-access-conditions/" aria-label="Consent and access conditions">
-<rect class="hit" x="91" y="438" width="179" height="48" rx="6"/>
-<circle cx="270" cy="462" r="9" fill="#ffffff" stroke="#1F7A5A" stroke-width="5"/>
-<text x="248.0" y="458.0" text-anchor="end" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="248.0">Consent and</tspan><tspan x="248.0" dy="18">access conditions</tspan></text>
+<rect class="hit" x="238" y="979" width="232" height="53" rx="6"/>
+<rect x="422" y="993.5999999999999" width="42" height="24" rx="12" fill="#ffffff" stroke="#1d1b17" stroke-width="4.5"/>
+<text x="408.0" y="1001.6" text-anchor="end" font-size="16" font-weight="500" fill="#1d1b17"><tspan x="408.0">Consent and</tspan><tspan x="408.0" dy="19">access conditions</tspan></text>
 </a>
 <a href="/pattern-life/patterns/licensing-language-data/" aria-label="Choosing licences">
-<rect class="hit" x="91" y="505" width="179" height="30" rx="6"/>
-<circle cx="270" cy="520" r="9" fill="#ffffff" stroke="#1F7A5A" stroke-width="5"/>
-<text x="248.0" y="525.0" text-anchor="end" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="248.0">Choosing licences</tspan></text>
-</a>
-<a href="/pattern-life/patterns/ldaca-role-skills-profile/" aria-label="Skills profile for the role">
-<rect class="hit" x="476" y="206" width="154" height="48" rx="6"/>
-<circle cx="490" cy="230" r="9" fill="#ffffff" stroke="#7A3FA0" stroke-width="5"/>
-<text x="512.0" y="226.0" text-anchor="start" font-size="15" font-weight="700" fill="#1d1b17"><tspan x="512.0">Skills profile</tspan><tspan x="512.0" dy="18">for the role</tspan></text>
-</a>
-<a href="/pattern-life/patterns/fair-and-care-principles/" aria-label="FAIR and CARE principles">
-<rect class="hit" x="476" y="273" width="238" height="30" rx="6"/>
-<circle cx="490" cy="288" r="9" fill="#ffffff" stroke="#7A3FA0" stroke-width="5"/>
-<text x="512.0" y="293.0" text-anchor="start" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="512.0">FAIR and CARE principles</tspan></text>
-</a>
-<a href="/pattern-life/patterns/shell-and-git-foundations/" aria-label="Shell, Git and GitHub">
-<rect class="hit" x="476" y="331" width="212" height="30" rx="6"/>
-<circle cx="490" cy="346" r="9" fill="#ffffff" stroke="#7A3FA0" stroke-width="5"/>
-<text x="512.0" y="351.0" text-anchor="start" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="512.0">Shell, Git and GitHub</tspan></text>
-</a>
-<a href="/pattern-life/patterns/pin-the-environment/" aria-label="Pinning the environment">
-<rect class="hit" x="476" y="389" width="229" height="30" rx="6"/>
-<rect x="480" y="394" width="20" height="20" rx="4" fill="#ffffff" stroke="#1d1b17" stroke-width="4"/>
-<text x="512.0" y="409.0" text-anchor="start" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="512.0">Pinning the environment</tspan></text>
-</a>
-<a href="/pattern-life/patterns/json-ld-foundations/" aria-label="JSON and JSON-LD">
-<rect class="hit" x="476" y="447" width="170" height="30" rx="6"/>
-<circle cx="490" cy="462" r="9" fill="#ffffff" stroke="#7A3FA0" stroke-width="5"/>
-<text x="512.0" y="467.0" text-anchor="start" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="512.0">JSON and JSON-LD</tspan></text>
-</a>
-<a href="/pattern-life/patterns/ro-crate-foundations/" aria-label="Understanding RO-Crate">
-<rect class="hit" x="476" y="505" width="221" height="30" rx="6"/>
-<circle cx="490" cy="520" r="9" fill="#ffffff" stroke="#7A3FA0" stroke-width="5"/>
-<text x="512.0" y="525.0" text-anchor="start" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="512.0">Understanding RO-Crate</tspan></text>
-</a>
-<a href="/pattern-life/patterns/ldac-profile-and-vocabulary/" aria-label="The LDaCA metadata profile">
-<rect class="hit" x="421" y="594" width="170" height="48" rx="6"/>
-<circle cx="435.0" cy="618.5" r="9" fill="#ffffff" stroke="#7A3FA0" stroke-width="5"/>
-<text x="457.0" y="614.5" text-anchor="start" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="457.0">The LDaCA</tspan><tspan x="457.0" dy="18">metadata profile</tspan></text>
-</a>
-<a href="/pattern-life/patterns/reproducible-curation-workflow/" aria-label="Curation workflow in code">
-<rect class="hit" x="421" y="704" width="170" height="48" rx="6"/>
-<circle cx="435.0" cy="728.5" r="9" fill="#ffffff" stroke="#1F7A5A" stroke-width="5"/>
-<text x="457.0" y="724.5" text-anchor="start" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="457.0">Curation</tspan><tspan x="457.0" dy="18">workflow in code</tspan></text>
-</a>
-<a href="/pattern-life/patterns/ldaca-platform-stack/" aria-label="The LDaCA platform stack">
-<rect class="hit" x="87" y="714" width="238" height="30" rx="6"/>
-<circle cx="325.0" cy="728.5" r="9" fill="#ffffff" stroke="#7A3FA0" stroke-width="5"/>
-<text x="303.0" y="733.5" text-anchor="end" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="303.0">The LDaCA platform stack</tspan></text>
+<rect class="hit" x="238" y="1047" width="232" height="34" rx="6"/>
+<rect x="422" y="1051.6" width="42" height="24" rx="12" fill="#ffffff" stroke="#1d1b17" stroke-width="4.5"/>
+<text x="408.0" y="1069.1" text-anchor="end" font-size="16" font-weight="500" fill="#1d1b17"><tspan x="408.0">Choosing licences</tspan></text>
 </a>
 <a href="/pattern-life/patterns/describe-collection-in-ro-crate/" aria-label="Describing the collection in RO-Crate with Crate-O">
-<rect class="hit" x="366" y="650" width="254" height="48" rx="6"/>
-<circle cx="380.0" cy="673.5" r="17" fill="#ffffff" stroke="#1d1b17" stroke-width="5"/>
-<circle cx="380.0" cy="673.5" r="5" fill="#1d1b17"/>
-<text x="410.0" y="669.5" text-anchor="start" font-size="15" font-weight="700" fill="#1d1b17"><tspan x="410.0">Describing the collection</tspan><tspan x="410.0" dy="18">in RO-Crate with Crate-O</tspan></text>
+<rect class="hit" x="168" y="1095" width="316" height="53" rx="6"/>
+<rect x="422" y="1109.6" width="56" height="24" rx="12" fill="#ffffff" stroke="#1d1b17" stroke-width="4.5"/>
+<text x="408.0" y="1117.6" text-anchor="end" font-size="16" font-weight="500" fill="#1d1b17"><tspan x="408.0">Describing the collection</tspan><tspan x="408.0" dy="19">in RO-Crate with Crate-O</tspan></text>
 </a>
-<a href="/pattern-life/patterns/notebooks-in-git/" aria-label="Notebooks in git">
-<rect class="hit" x="476" y="812" width="170" height="30" rx="6"/>
-<rect x="480" y="817.0" width="20" height="20" rx="4" fill="#ffffff" stroke="#1d1b17" stroke-width="4"/>
-<text x="512.0" y="832.0" text-anchor="start" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="512.0">Notebooks in git</tspan></text>
+<a href="/pattern-life/patterns/ldaca-role-skills-profile/" aria-label="Skills profile for the role">
+<rect class="hit" x="544" y="278" width="183" height="53" rx="6"/>
+<circle cx="560" cy="304.0" r="9" fill="#ffffff" stroke="#7A3FA0" stroke-width="5"/>
+<text x="584.0" y="300.0" text-anchor="start" font-size="16" font-weight="700" fill="#1d1b17"><tspan x="584.0">Skills profile</tspan><tspan x="584.0" dy="19">for the role</tspan></text>
 </a>
-<a href="/pattern-life/patterns/choose-a-language-archive/" aria-label="Choosing a language archive">
-<rect class="hit" x="476" y="861" width="170" height="48" rx="6"/>
-<circle cx="490" cy="885.0" r="9" fill="#ffffff" stroke="#1F7A5A" stroke-width="5"/>
-<text x="512.0" y="881.0" text-anchor="start" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="512.0">Choosing a</tspan><tspan x="512.0" dy="18">language archive</tspan></text>
+<a href="/pattern-life/patterns/fair-and-care-principles/" aria-label="FAIR and CARE principles">
+<rect class="hit" x="544" y="387" width="174" height="53" rx="6"/>
+<circle cx="560" cy="413.6333333333333" r="9" fill="#ffffff" stroke="#7A3FA0" stroke-width="5"/>
+<text x="584.0" y="409.6" text-anchor="start" font-size="16" font-weight="500" fill="#1d1b17"><tspan x="584.0">FAIR and CARE</tspan><tspan x="584.0" dy="19">principles</tspan></text>
 </a>
-<a href="/pattern-life/patterns/doi-for-language-collections/" aria-label="Getting a DOI">
-<rect class="hit" x="476" y="928" width="145" height="30" rx="6"/>
-<circle cx="490" cy="943.0" r="9" fill="#ffffff" stroke="#1F7A5A" stroke-width="5"/>
-<text x="512.0" y="948.0" text-anchor="start" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="512.0">Getting a DOI</tspan></text>
+<a href="/pattern-life/patterns/shell-and-git-foundations/" aria-label="Shell, Git and GitHub">
+<rect class="hit" x="544" y="506" width="245" height="34" rx="6"/>
+<circle cx="560" cy="523.2666666666667" r="9" fill="#ffffff" stroke="#7A3FA0" stroke-width="5"/>
+<text x="584.0" y="528.8" text-anchor="start" font-size="16" font-weight="500" fill="#1d1b17"><tspan x="584.0">Shell, Git and GitHub</tspan></text>
 </a>
-<a href="/pattern-life/patterns/ldaca-portal-onboarding/" aria-label="Onboarding to the LDaCA portal">
-<rect class="hit" x="476" y="977" width="170" height="48" rx="6"/>
-<circle cx="490" cy="1001.0" r="9" fill="#ffffff" stroke="#1F7A5A" stroke-width="5"/>
-<text x="512.0" y="997.0" text-anchor="start" font-size="15" font-weight="700" fill="#1d1b17"><tspan x="512.0">Onboarding to</tspan><tspan x="512.0" dy="18">the LDaCA portal</tspan></text>
+<a href="/pattern-life/patterns/pin-the-environment/" aria-label="Pinning the environment">
+<rect class="hit" x="544" y="606" width="157" height="53" rx="6"/>
+<rect x="550" y="622.8999999999999" width="20" height="20" rx="3" fill="#ffffff" stroke="#1d1b17" stroke-width="4"/>
+<text x="584.0" y="628.9" text-anchor="start" font-size="16" font-weight="500" fill="#1d1b17"><tspan x="584.0">Pinning the</tspan><tspan x="584.0" dy="19">environment</tspan></text>
+</a>
+<a href="/pattern-life/patterns/json-ld-foundations/" aria-label="JSON and JSON-LD">
+<rect class="hit" x="544" y="726" width="201" height="34" rx="6"/>
+<circle cx="560" cy="742.5333333333333" r="9" fill="#ffffff" stroke="#7A3FA0" stroke-width="5"/>
+<text x="584.0" y="748.0" text-anchor="start" font-size="16" font-weight="500" fill="#1d1b17"><tspan x="584.0">JSON and JSON-LD</tspan></text>
+</a>
+<a href="/pattern-life/patterns/ro-crate-foundations/" aria-label="Understanding RO-Crate">
+<rect class="hit" x="544" y="835" width="254" height="34" rx="6"/>
+<circle cx="560" cy="852.1666666666665" r="9" fill="#ffffff" stroke="#7A3FA0" stroke-width="5"/>
+<text x="584.0" y="857.7" text-anchor="start" font-size="16" font-weight="500" fill="#1d1b17"><tspan x="584.0">Understanding RO-Crate</tspan></text>
+</a>
+<a href="/pattern-life/patterns/ldac-profile-and-vocabulary/" aria-label="The LDaCA metadata profile">
+<rect class="hit" x="544" y="935" width="201" height="53" rx="6"/>
+<circle cx="560" cy="961.7999999999998" r="9" fill="#ffffff" stroke="#7A3FA0" stroke-width="5"/>
+<text x="584.0" y="957.8" text-anchor="start" font-size="16" font-weight="500" fill="#1d1b17"><tspan x="584.0">The LDaCA</tspan><tspan x="584.0" dy="19">metadata profile</tspan></text>
+</a>
+<a href="/pattern-life/patterns/archive-with-paradisec/" aria-label="Archiving with PARADISEC">
+<rect class="hit" x="98" y="1330" width="183" height="53" rx="6"/>
+<circle cx="265" cy="1356.4" r="9" fill="#ffffff" stroke="#C27C0E" stroke-width="5"/>
+<text x="241.0" y="1352.4" text-anchor="end" font-size="16" font-weight="700" fill="#1d1b17"><tspan x="241.0">Archiving with</tspan><tspan x="241.0" dy="19">PARADISEC</tspan></text>
+</a>
+<a href="/pattern-life/patterns/ldaca-platform-stack/" aria-label="The LDaCA platform stack">
+<rect class="hit" x="544" y="1255" width="183" height="53" rx="6"/>
+<circle cx="560" cy="1281.4" r="9" fill="#ffffff" stroke="#7A3FA0" stroke-width="5"/>
+<text x="584.0" y="1277.4" text-anchor="start" font-size="16" font-weight="500" fill="#1d1b17"><tspan x="584.0">The LDaCA</tspan><tspan x="584.0" dy="19">platform stack</tspan></text>
 </a>
 <a href="/pattern-life/patterns/ldaca-access-control/" aria-label="LDaCA access control">
-<rect class="hit" x="66" y="812" width="204" height="30" rx="6"/>
-<circle cx="270" cy="827.0" r="9" fill="#ffffff" stroke="#7A3FA0" stroke-width="5"/>
-<text x="248.0" y="832.0" text-anchor="end" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="248.0">LDaCA access control</tspan></text>
+<rect class="hit" x="544" y="1322" width="236" height="34" rx="6"/>
+<circle cx="560" cy="1339.4" r="9" fill="#ffffff" stroke="#7A3FA0" stroke-width="5"/>
+<text x="584.0" y="1344.9" text-anchor="start" font-size="16" font-weight="500" fill="#1d1b17"><tspan x="584.0">LDaCA access control</tspan></text>
 </a>
 <a href="/pattern-life/patterns/ldaca-api-in-notebooks/" aria-label="The LDaCA API in notebooks">
-<rect class="hit" x="125" y="861" width="145" height="48" rx="6"/>
-<circle cx="270" cy="885.0" r="9" fill="#ffffff" stroke="#7A3FA0" stroke-width="5"/>
-<text x="248.0" y="881.0" text-anchor="end" font-size="15" font-weight="500" fill="#1d1b17"><tspan x="248.0">The LDaCA API</tspan><tspan x="248.0" dy="18">in notebooks</tspan></text>
+<rect class="hit" x="544" y="1371" width="174" height="53" rx="6"/>
+<circle cx="560" cy="1397.4" r="9" fill="#ffffff" stroke="#7A3FA0" stroke-width="5"/>
+<text x="584.0" y="1393.4" text-anchor="start" font-size="16" font-weight="500" fill="#1d1b17"><tspan x="584.0">The LDaCA API</tspan><tspan x="584.0" dy="19">in notebooks</tspan></text>
 </a>
 <a href="/pattern-life/patterns/learn-on-a-real-collection/" aria-label="Learning on a real collection">
-<rect class="hit" x="108" y="919" width="162" height="48" rx="6"/>
-<circle cx="270" cy="943.0" r="9" fill="#ffffff" stroke="#7A3FA0" stroke-width="5"/>
-<text x="248.0" y="939.0" text-anchor="end" font-size="15" font-weight="700" fill="#1d1b17"><tspan x="248.0">Learning on a</tspan><tspan x="248.0" dy="18">real collection</tspan></text>
+<rect class="hit" x="544" y="1429" width="192" height="53" rx="6"/>
+<circle cx="560" cy="1455.4" r="9" fill="#ffffff" stroke="#7A3FA0" stroke-width="5"/>
+<text x="584.0" y="1451.4" text-anchor="start" font-size="16" font-weight="700" fill="#1d1b17"><tspan x="584.0">Learning on a</tspan><tspan x="584.0" dy="19">real collection</tspan></text>
+</a>
+<a href="/pattern-life/patterns/reproducible-curation-workflow/" aria-label="Curation workflow in code">
+<rect class="hit" x="265" y="1373" width="201" height="53" rx="6"/>
+<circle cx="450" cy="1399.9" r="9" fill="#ffffff" stroke="#1F7A5A" stroke-width="5"/>
+<text x="426.0" y="1395.9" text-anchor="end" font-size="16" font-weight="500" fill="#1d1b17"><tspan x="426.0">Curation</tspan><tspan x="426.0" dy="19">workflow in code</tspan></text>
+</a>
+<a href="/pattern-life/patterns/notebooks-in-git/" aria-label="Notebooks in git">
+<rect class="hit" x="327" y="1431" width="139" height="53" rx="6"/>
+<rect x="440" y="1447.9" width="20" height="20" rx="3" fill="#ffffff" stroke="#1d1b17" stroke-width="4"/>
+<text x="426.0" y="1453.9" text-anchor="end" font-size="16" font-weight="500" fill="#1d1b17"><tspan x="426.0">Notebooks</tspan><tspan x="426.0" dy="19">in git</tspan></text>
+</a>
+<a href="/pattern-life/patterns/choose-a-language-archive/" aria-label="Choosing a language archive">
+<rect class="hit" x="265" y="1489" width="201" height="53" rx="6"/>
+<circle cx="450" cy="1515.9" r="9" fill="#ffffff" stroke="#1F7A5A" stroke-width="5"/>
+<text x="426.0" y="1511.9" text-anchor="end" font-size="16" font-weight="500" fill="#1d1b17"><tspan x="426.0">Choosing a</tspan><tspan x="426.0" dy="19">language archive</tspan></text>
+</a>
+<a href="/pattern-life/patterns/doi-for-language-collections/" aria-label="Getting a DOI">
+<rect class="hit" x="292" y="1557" width="174" height="34" rx="6"/>
+<circle cx="450" cy="1573.9" r="9" fill="#ffffff" stroke="#1F7A5A" stroke-width="5"/>
+<text x="426.0" y="1579.4" text-anchor="end" font-size="16" font-weight="500" fill="#1d1b17"><tspan x="426.0">Getting a DOI</tspan></text>
+</a>
+<a href="/pattern-life/patterns/ldaca-portal-onboarding/" aria-label="Onboarding to the LDaCA portal">
+<rect class="hit" x="265" y="1605" width="201" height="53" rx="6"/>
+<circle cx="450" cy="1631.9" r="9" fill="#ffffff" stroke="#1F7A5A" stroke-width="5"/>
+<text x="426.0" y="1627.9" text-anchor="end" font-size="16" font-weight="700" fill="#1d1b17"><tspan x="426.0">Onboarding to</tspan><tspan x="426.0" dy="19">the LDaCA portal</tspan></text>
 </a>
 </svg>

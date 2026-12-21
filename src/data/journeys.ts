@@ -194,4 +194,21 @@ export const journeys: Journey[] = [
       'learn-on-a-real-collection',
     ],
   },
+  {
+    title: 'Cleaning a legacy text corpus in an Indigenous language',
+    intro:
+      'For a researcher who has inherited texts in an Indigenous language as plain .txt files: convert them to Unicode, untangle their structure and orthography, make analysis-ready versions, settle consent and licences with the community, then describe the corpus in RO-Crate and archive it with PARADISEC.',
+    steps: [
+      'language-collection-inventory',
+      'raw-data-read-only',
+      'legacy-text-encodings',
+      'legacy-text-structure',
+      'orthography-normalisation',
+      'analysis-ready-text',
+      'consent-and-access-conditions',
+      'licensing-language-data',
+      'describe-collection-in-ro-crate',
+      'archive-with-paradisec',
+    ],
+  },
 ];
