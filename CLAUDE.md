@@ -101,6 +101,7 @@ and where we left off. Keep it up to date at the end of each working session.
   - Stops are patterns and lines are journeys. Shared stops are capsules where the lines run side by side. On the
     language-data map, stops also in the notebook area have square corners.
   - The layout is **vertical, so that it never needs a sideways scroll**. The user rejected the horizontal version.
+- The general layout rules are written at the top of both map scripts; read them before making a new map.
 - Made by `scripts/language-data-map.py` and `scripts/notebooks-map.py` (`npm run maps` runs both). The notebooks
   script is the more general one: its route is a list of `split` and `trunk` sections. The stop lists are hard-coded in the script, so update them
   when the journeys change, rerun it and commit the SVG.

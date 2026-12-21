@@ -5,6 +5,17 @@ No lines cross: line 1 runs straight down the middle; line 3 runs beside it on t
 share patterns and branches off to the left otherwise; line 2 has its own branch on the right and joins
 the others at the Crate-O stop. Shared stops are capsule-shaped interchanges.
 Run with `npm run maps`; the output is committed. If the journeys change, update the stop lists below.
+
+Design rules for journey maps (decided with the site owner, December 2026):
+- Vertical layout that scales to the page width: never a sideways scroll.
+- Lines never cross. Where journeys visit the same patterns in a row, their lines run side by side
+  through a capsule-shaped interchange stop.
+- Each map uses its own line colours, different from the other maps'.
+- Thick lines, a numbered roundel at the start of each line, and the end stops of each line in bold.
+- Every stop (marker and label together) is a link to its pattern; the SVG is inlined in the page.
+- Labels never touch a line: wrap them, or move the line, until they are clear. Check with
+  `rsvg-convert -w 800 map.svg -o map.png` before committing.
+- A legend at the top names every journey and every special stop shape.
 """
 import sys
 
